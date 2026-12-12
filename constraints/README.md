@@ -136,8 +136,8 @@ Contains timing constraints for Intel FPGAs:
 
 ### Timing Violations
 - Reduce clock frequency
-- Check critical paths (see `docs/TIMING_ANALYSIS.md`)
-- Apply optimizations (see `docs/OPTIMIZATION_GUIDE.md`)
+- Check critical paths in the timing report
+- Apply optimizations to the failing path
 
 ### Pin Assignment Errors
 - Verify pin numbers in board schematic
@@ -153,5 +153,3 @@ Contains timing constraints for Intel FPGAs:
 
 - [Vivado Constraints User Guide](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2021_1/ug949-vivado-design-suite-user-guide.pdf)
 - [Quartus Prime Timing Analyzer](https://www.intel.com/content/www/us/en/programmable/documentation/)
-- See `docs/SYNTHESIS.md` for complete synthesis guide
-
