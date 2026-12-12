@@ -153,3 +153,4 @@ Contains timing constraints for Intel FPGAs:
 
 - [Vivado Constraints User Guide](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2021_1/ug949-vivado-design-suite-user-guide.pdf)
 - [Quartus Prime Timing Analyzer](https://www.intel.com/content/www/us/en/programmable/documentation/)
+- See [`docs/FPGA_DEMO.md`](../docs/FPGA_DEMO.md) for the FPGA demo guide (`fpga_top.sv`, board constraints, display modes)
